@@ -1,2 +1,2 @@
 # github-action-test
-This repository is to test GitHub action flow.
+This repository is to test GitHub action flow!
